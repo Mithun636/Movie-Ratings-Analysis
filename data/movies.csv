@@ -1,0 +1,36 @@
+movie_id,title,genre,year,rating,user_id
+1,Inception,Sci-Fi,2010,9,101
+2,Interstellar,Sci-Fi,2014,8.7,102
+3,The Dark Knight,Action,2008,9.1,103
+4,Parasite,Thriller,2019,8.6,104
+5,Titanic,Romance,1997,7.8,105
+6,Avatar,Sci-Fi,2009,7.9,106
+7,Avengers: Endgame,Action,2019,8.4,107
+8,La La Land,Romance,2016,8,108
+9,Joker,Drama,2019,8.5,109
+10,The Matrix,Sci-Fi,1999,8.7,110
+11,Inception,Sci-Fi,2010,9.2,111
+12,Interstellar,Sci-Fi,2014,8.5,112
+13,Parasite,Thriller,2019,8.8,113
+14,Joker,Drama,2019,8.4,114
+15,The Dark Knight,Action,2008,9.2,115
+16,Titanic,Romance,1997,7.9,116
+17,Avatar,Sci-Fi,2009,8,117
+18,Avengers: Endgame,Action,2019,8.3,118
+19,La La Land,Romance,2016,8.1,119
+20,The Matrix,Sci-Fi,1999,8.6,120
+21,The Godfather,Crime,1972,9.2,121
+22,The Shawshank Redemption,Drama,1994,9.3,122
+23,Pulp Fiction,Crime,1994,8.9,123
+24,Forrest Gump,Drama,1994,8.8,124
+25,Fight Club,Drama,1999,8.8,125
+26,The Lord of the Rings: The Return of the King,Fantasy,2003,8.9,126
+27,The Social Network,Drama,2010,7.7,127
+28,Gladiator,Action,2000,8.5,128
+29,The Lion King,Animation,1994,8.5,129
+30,Toy Story,Animation,1995,8.3,130
+31,Finding Nemo,Animation,2003,8.1,131
+32,Up,Animation,2009,8.2,132
+33,Inside Out,Animation,2015,8.1,133
+34,Coco,Animation,2017,8.4,134
+35,Moana,Animation,2016,7.6,135
